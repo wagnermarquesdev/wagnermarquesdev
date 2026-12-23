@@ -22,5 +22,5 @@
 | Crimson Tales | RPG 3D em desenvolvimento | Unity  ·  UnrealEngine  · C# | Em desenvolvimento 
 
 ### 📫 Contato
-[![Site](https://img.shields.io/badge/Site-crimsongenesis.com.br-8B0000?style=flat)](https://portfolio.crimsongenesis.com.br)
+[![Portfólio](https://img.shields.io/badge/Site-crimsongenesis.com.br-8B0000?style=flat)](https://portfolio.crimsongenesis.com.br)
 [![Instagram](https://img.shields.io/badge/Instagram-@wagnermarquesdev-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/wagnermarquesdev)
